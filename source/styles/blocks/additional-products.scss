@@ -272,7 +272,8 @@
   }
 }
 
-.additional-products__gift {
+.additional-products__promo::before {
+  content: "";
   display: block;
   background-image: url("../../icons/stack.svg#gift");
   background-repeat: no-repeat;
