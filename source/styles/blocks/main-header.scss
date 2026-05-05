@@ -12,10 +12,11 @@
     position: absolute;
     display: block;
     width: 50%;
+    min-width: 1041px;
     min-height: 694px;
     top: 0;
     right: 0;
-    left: inherit;
+    left: 50%;
     background-image:
       linear-gradient(rgba(104, 183, 56, 0.85), rgba(104, 183, 56, 0.85)),
       image-set(
@@ -25,7 +26,7 @@
         url("../../images/hero-background-desktop@2x.png") 2x
       );
     background-size: cover;
-    background-position: top left;
+    background-position: top right;
     background-repeat: no-repeat;
     z-index: -1;
   }
