@@ -25,7 +25,8 @@
         url("../../images/hero-background-desktop@1x.png") 1x,
         url("../../images/hero-background-desktop@2x.png") 2x
       );
-    background-size: cover;
+    background-size: auto;
+    background-color: #525157;
     background-position: top right;
     background-repeat: no-repeat;
     z-index: -1;

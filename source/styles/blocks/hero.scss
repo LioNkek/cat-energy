@@ -48,9 +48,10 @@
   min-height: 302px;
 
   z-index: -1;
-  background-size: cover;
+  background-size: auto;
   background-position: top;
   background-repeat: no-repeat;
+  background-color: #525157;
   background-image:
     linear-gradient(rgba(104, 183, 56, 0.85), rgba(104, 183, 56, 0.85)),
     image-set(
