@@ -1,45 +1,23 @@
-# Личный проект «{{projectTitle}}»
+# Кэт Энерджи — Адаптивный интернет-магазин корма для котов
 
-* Студент: [Lev](https://github.com/LioNkek)
-* Наставник: [Академия](https://htmlacademy.ru/).
-* Сайт: [кэт энерджи](https://lionkek.github.io/cat-energy/build/)
+> **Учебный проект в рамках курса «HTML и CSS. Адаптивная вёрстка и автоматизация» от HTML Academy.**
 
----
+## 🔗 Ссылки
+- **🔴 Демо проекта:** [Открыть сайт «Кэт Энерджи»](https://lionkek.github.io/cat-energy/)
+- **👨‍💻 Студент:** [Лев Ковалев (LioNkek)](https://github.com/LioNkek)
+- **🏫 Платформа:** [HTML Academy](https://htmlacademy.ru/)
 
-**Обратите внимание, что папка с вашими исходными файлами для работы над проектом — `source/`.**
+## 📖 О проекте
+Адаптивный сайт интернет-магазина товаров для котов. Реализована адаптация под мобильные устройства, планшеты и десктопы. В проекте использована методология БЭМ, сборка Gulp и препроцессор SCSS.
 
-_Не удаляйте и не обращайте внимание на файлы и папки:_<br>
-_`.github`, `.editorconfig`, `.eslintrc`, `.gitattributes`, `.gitignore`, `.linthtmlrc`, `.stylelintrc`, `.gulpfile.js`, `svgo.config.js` `package.json`, `package-lock.json`._
+## 🛠 Стек технологий
+- **Разметка:** HTML5 (семантическая верстка)
+- **Стилизация:** SCSS (методология БЭМ, flexbox, grid, адаптивность)
+- **Скрипты:** JavaScript (ES6+, работа с DOM, интерактивные элементы)
+- **Сборка:** Gulp (оптимизация графики, сборка спрайтов, линтинг)
+- **Инструменты:** Git, npm, Stylelint, ESLint
 
----
-
-### Памятка
-
-#### 1. Зарегистрируйтесь на Гитхабе
-
-Если у вас ещё нет аккаунта на [github.com](https://github.com/join), скорее зарегистрируйтесь.
-
-#### 2. Создайте форк
-
-[Откройте мастер-репозиторий]({{homepage}}) и нажмите кнопку «Fork» в правом верхнем углу. Репозиторий из Академии будет скопирован в ваш аккаунт.
-
-<img width="800" alt="" src="https://user-images.githubusercontent.com/10909/60808133-3a7ace00-a190-11e9-9d29-401b02036a9c.jpg">
-
-Получится вот так:
-
-<img width="800" alt="" src="https://user-images.githubusercontent.com/10909/60808135-3a7ace00-a190-11e9-9a8d-7390b3784c65.jpg">
-
-#### 3. Клонируйте репозиторий на свой компьютер
-
-Будьте внимательны: нужно клонировать свой репозиторий (форк), а не репозиторий Академии.
-
-#### 4. Начинайте обучение!
-
----
-
-<a href="https://htmlacademy.ru/intensive/adaptive"><img align="left" width="50" height="50" alt="HTML Academy" src="https://up.htmlacademy.ru/static/img/intensive/adaptive/logo-for-github-2.png"></a>
-
-Репозиторий создан для обучения на профессиональном онлайн‑курсе «[HTML и CSS. Адаптивная вёрстка и автоматизация](https://htmlacademy.ru/intensive/adaptive)» от [HTML Academy](https://htmlacademy.ru).
-
-[check-image]: https://github.com/htmlacademy-adaptive/{{userId}}-{{projectName}}/workflows/Project%20check/badge.svg?branch=master
-[check-url]: https://github.com/htmlacademy-adaptive/{{userId}}-{{projectName}}/actions
+## ⚙️ Как запустить проект локально
+1. Клонируйте репозиторий:
+   ```bash
+   git clone https://github.com/LioNkek/cat-energy.git
